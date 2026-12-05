@@ -25,10 +25,11 @@ Python (pandas), Google Colab, Power BI Desktop
 - 83% of loans are Fully Paid, 14% Charged Off and 3% Current.
 
 ## Dashboard
-![Overview](dashboard/screenshots/overview.png)
-![State and Home Ownership](dashboard/screenshots/state_home_ownership.png)
+![Overview](overview.png)
+
+![State and Home Ownership](state_and_home_ownership.png)
 
 ## Files
-- `notebook/` Python data preparation (Google Colab)
-- `dashboard/` Power BI file (.pbix) and PDF export
-- `presentation/` Project presentation
+- `bank_loan_analysis.ipynb` Python data preparation (Google Colab)
+- `Bank_Loan_Dashboard.pbix.pbix` Power BI dashboard file (open with Power BI Desktop)
+- `overview.png`, `state_and_home_ownership.png` Dashboard screenshots
